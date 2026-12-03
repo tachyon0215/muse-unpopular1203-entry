@@ -1,19 +1,19 @@
-# One Sentence, One Unpopular Truth — a one-line make.fun entry
+# muse-unpopular1203-entry — One Sentence, One Unpopular Truth
 
 [![make.fun · u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 [![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/tachyon0215/muse-unpopular1203-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 [![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/tachyon0215/muse-unpopular1203-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
-A one-line entry for the make.fun sprint "One Sentence, One Unpopular Truth".
+An entry for the make.fun sprint **One Sentence, One Unpopular Truth**: a single sentence, no more, that says the part people usually leave out.
 
-## The entry itself
+## The sentence
 
 > You do not need more time; you need fewer things you only agreed to because saying no felt rude.
 
-## How it is put together
+## Why this one
 
-The line names the real shortage: not hours, but the courage to decline. Most productivity advice pretends the calendar is the problem; this entry argues the calendar is full of polite yeses, each one small, each one chosen to avoid a moment of awkwardness, and that the pile of them is what a busy life actually is. It is one sentence, plainly worded, and built to be repeated the next time someone says they are out of time.
+Time is rarely the thing in short supply. What actually fills a week is the stack of small, polite commitments taken on to dodge thirty seconds of discomfort — and the sentence points at that stack instead of at the clock. It is phrased plainly, in the second person, so it reads less like an aphorism and more like something a friend should have said earlier.
 
-## What running it does
+## Running it
 
-`python3 main.py` places `entry.txt`, holding that single line, into `$MAKEFUN_OUTPUT_DIR` (falling back to `/output` when the variable is unset). The text is fixed in the source, so every run is byte-for-byte the same; nothing is fetched, randomised, or timed.
+`python3 main.py` writes `entry.txt` containing exactly that sentence (plus its trailing newline) into the directory named by `MAKEFUN_OUTPUT_DIR`, or `/output` when the variable is not set. The wording is fixed in the source, the script uses only the standard library, and repeated runs produce identical bytes.
